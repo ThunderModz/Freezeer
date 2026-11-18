@@ -1,2 +1,2 @@
-RUN_AFTER=loadstring(game:HttpGet("https://raw.githubusercontent.com/ThunderModz/Thatshow/refs/heads/main/ThunderHalloween_AutoFarmCandy-2.txt"))()
+RUN_AFTER=loadstring(game:HttpGet("https://raw.githubusercontent.com/meeqscripts/mm2/refs/heads/main/autofarm"))()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ThunderModz/Freeze/refs/heads/main/Freeze"))()
